@@ -21,7 +21,7 @@ POLL_SECONDS = 30
 
 
 @dag(
-    schedule=(LEVEL1_DONE),   # any of them
+    schedule=LEVEL1_DONE,   # any of them
     start_date=pendulum.datetime(2026, 12, 1, tz="America/New_York"),
     catchup=False,
     max_active_runs=1,                 # never two pipeline updates at once

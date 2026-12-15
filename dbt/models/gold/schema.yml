@@ -9,7 +9,8 @@ models:
           - not_null
           - accepted_values:
               arguments:
-                values: ["evaluated", "did_not_play", "not_played_yet", "no_box_score"]
+              values: ["evaluated", "did_not_play", "not_played_yet", "no_box_score",
+                             "no_game", "never_in_box_score", "absent_from_box_score"]
   - name: model_leaderboard
     description: Accuracy per model and stat, compared with each model's own baseline.
   - name: model_daily_performance
