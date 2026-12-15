@@ -38,7 +38,7 @@ def read_state(w: WorkspaceClient) -> dict:
 
 
 @dag(
-    schedule="17 11 * * *",                   # daily, 11:17 UTC (6:17 a.m. New York), after late games end
+    schedule=None,                   # daily, 11:17 UTC (6:17 a.m. New York), after late games end
     start_date=pendulum.datetime(2026, 11, 1, tz="UTC"),
     catchup=False,
     max_active_runs=1,

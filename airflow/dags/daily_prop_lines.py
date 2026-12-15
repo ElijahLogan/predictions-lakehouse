@@ -115,7 +115,7 @@ def eastern_game_date(commence_time: str) -> str:
 
 
 @dag(
-    schedule="23 11,15,18 * * *",  # Eastern: morning open, afternoon, close to tip-off
+    schedule=None,  # Eastern: morning open, afternoon, close to tip-off
     start_date=pendulum.datetime(2026, 11, 1, tz="America/New_York"),
     catchup=False,
     max_active_runs=1,

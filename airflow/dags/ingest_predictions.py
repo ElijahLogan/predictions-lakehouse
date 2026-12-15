@@ -45,7 +45,7 @@ def read_state(w: WorkspaceClient) -> dict:
 
 
 @dag(
-    schedule="*/30 * * * *",                 # every 30 minutes
+    schedule=None,                 # every 30 minutes
     start_date=pendulum.datetime(2026, 11, 1, tz="UTC"),
     catchup=False,
     max_active_runs=1,                       # runs never overlap, so state is never written twice at once
